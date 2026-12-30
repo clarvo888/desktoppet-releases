@@ -1,19 +1,19 @@
 {
-  "version": "0.4.0",
-  "notes": "能自动更新了；坐姿、睡姿、翻肚皮都按身材重新调过",
-  "pub_date": "2026-12-30T04:42:57Z",
+  "version": "0.5.0",
+  "notes": "聊天能接 ChatGPT、Gemini、DeepSeek、Kimi 等十来家的 Key；宠物说的话更多了，按品种和性格各有各的说法",
+  "pub_date": "2026-12-30T05:23:57Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaGFIQlVHUGc4NTJzRDJpeGFZRi9OMlRPVjdpT1BnN3Fab0xzRjNGeUxKMjY1NnFORERUaUtFbWMvN3ZxZ0wxS0R5bHdUc0lYZ2dkK2ZxYTNjQVRtd2lFTWhzOFdWMGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA1Nzc3CWZpbGU6RGVza3RvcFBldC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMAp6KzUvVjA4NUV2ZmVFallPM3ViSEQxRGhFdXZCaWwrUTRwR3JLYnlIbG05K2xJOSsvTzBqVXlBWTVSemhaTVkrYmtGaVh1b1FPekNGOUZUOUN3NjdBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/clarvo888/desktoppet-releases/main/v0.4.0/DesktopPet-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaGFIQlVHUGc4NTNVaVJvNGdpYnNKbkFlK1J5bTdKVTkwNmdqVHNCbVkrTVRqdExxbVhUQ2tJU3FQSFR1NktkTm9iaVdHYU9EUHhLemtxcUlSeWt5RGhkYmNYZXV5NUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA4MjM3CWZpbGU6RGVza3RvcFBldC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMAo0VnB3cmd1UklMSHltSjlpeW5vb0Uvb1pEVUF1TzVrcWQ1VW16QVF4UHBpSUl0L2svNUJLMFUwRlRHN1MrVFcya2xxOHJEVVNIMkVtVXRCMDhHekVCdz09Cg==",
+      "url": "https://raw.githubusercontent.com/clarvo888/desktoppet-releases/main/v0.5.0/DesktopPet-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaGFIQlVHUGc4NTJRc3VLSHMwNGl3UnFvVG1hSncvdmRKRjhJNjZ6QXBTVGM0NldQaHV0VURJWmk4Q04yelFEZXFkRFJ1RTFSaU5wSit4S3JqdUNlNUZ1UUlDYmJBYWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA1Nzc3CWZpbGU6RGVza3RvcFBldC5hcHAudGFyLmd6CXZlcnNpb246MC40LjAKR0c1ejFKaXg2RE1CcGRoakJscU0zVjIwQlNXSFR1Nm1NL2dLdTNxMk1CMjlCN1VDdCtOV1dsNjNKRDVQMVpIZk4zeXQ3d2UrUU52ZHp0Vk9XdWJuQkE9PQo=",
-      "url": "https://raw.githubusercontent.com/clarvo888/desktoppet-releases/main/v0.4.0/DesktopPet.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaGFIQlVHUGc4NTJpU0JINHlSWVVoZ0xFRzJzenVTRHlwMnAvYXRWZVVtQlh1S3BmMFNHazVvOHpjekJwTDdER1V3OHdLcEYrMWVaMjd6Y0NhTHlXSXFJWnVka2h6aWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA4MjM3CWZpbGU6RGVza3RvcFBldC5hcHAudGFyLmd6CXZlcnNpb246MC41LjAKd01xRHUzaGdQR21HT0pmcEtNZkRmOTlHTFg3NjhIbU5USUhlczJYTEpDSGdCc0FlWFVrVXBsQXFtWHI2NmJEQVpVRDRRUWYzY0ZGWld4Mi9vL2ovQnc9PQo=",
+      "url": "https://raw.githubusercontent.com/clarvo888/desktoppet-releases/main/v0.5.0/DesktopPet.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaGFIQlVHUGc4NTJRc3VLSHMwNGl3UnFvVG1hSncvdmRKRjhJNjZ6QXBTVGM0NldQaHV0VURJWmk4Q04yelFEZXFkRFJ1RTFSaU5wSit4S3JqdUNlNUZ1UUlDYmJBYWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA1Nzc3CWZpbGU6RGVza3RvcFBldC5hcHAudGFyLmd6CXZlcnNpb246MC40LjAKR0c1ejFKaXg2RE1CcGRoakJscU0zVjIwQlNXSFR1Nm1NL2dLdTNxMk1CMjlCN1VDdCtOV1dsNjNKRDVQMVpIZk4zeXQ3d2UrUU52ZHp0Vk9XdWJuQkE9PQo=",
-      "url": "https://raw.githubusercontent.com/clarvo888/desktoppet-releases/main/v0.4.0/DesktopPet.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaGFIQlVHUGc4NTJpU0JINHlSWVVoZ0xFRzJzenVTRHlwMnAvYXRWZVVtQlh1S3BmMFNHazVvOHpjekJwTDdER1V3OHdLcEYrMWVaMjd6Y0NhTHlXSXFJWnVka2h6aWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA4MjM3CWZpbGU6RGVza3RvcFBldC5hcHAudGFyLmd6CXZlcnNpb246MC41LjAKd01xRHUzaGdQR21HT0pmcEtNZkRmOTlHTFg3NjhIbU5USUhlczJYTEpDSGdCc0FlWFVrVXBsQXFtWHI2NmJEQVpVRDRRUWYzY0ZGWld4Mi9vL2ovQnc9PQo=",
+      "url": "https://raw.githubusercontent.com/clarvo888/desktoppet-releases/main/v0.5.0/DesktopPet.app.tar.gz"
     }
   }
 }
