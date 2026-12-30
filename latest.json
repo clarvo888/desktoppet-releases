@@ -1,0 +1,19 @@
+{
+  "version": "0.4.0",
+  "notes": "能自动更新了；坐姿、睡姿、翻肚皮都按身材重新调过",
+  "pub_date": "2026-12-30T04:42:57Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaGFIQlVHUGc4NTJzRDJpeGFZRi9OMlRPVjdpT1BnN3Fab0xzRjNGeUxKMjY1NnFORERUaUtFbWMvN3ZxZ0wxS0R5bHdUc0lYZ2dkK2ZxYTNjQVRtd2lFTWhzOFdWMGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA1Nzc3CWZpbGU6RGVza3RvcFBldC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMAp6KzUvVjA4NUV2ZmVFallPM3ViSEQxRGhFdXZCaWwrUTRwR3JLYnlIbG05K2xJOSsvTzBqVXlBWTVSemhaTVkrYmtGaVh1b1FPekNGOUZUOUN3NjdBUT09Cg==",
+      "url": "https://raw.githubusercontent.com/clarvo888/desktoppet-releases/main/v0.4.0/DesktopPet-setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaGFIQlVHUGc4NTJRc3VLSHMwNGl3UnFvVG1hSncvdmRKRjhJNjZ6QXBTVGM0NldQaHV0VURJWmk4Q04yelFEZXFkRFJ1RTFSaU5wSit4S3JqdUNlNUZ1UUlDYmJBYWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA1Nzc3CWZpbGU6RGVza3RvcFBldC5hcHAudGFyLmd6CXZlcnNpb246MC40LjAKR0c1ejFKaXg2RE1CcGRoakJscU0zVjIwQlNXSFR1Nm1NL2dLdTNxMk1CMjlCN1VDdCtOV1dsNjNKRDVQMVpIZk4zeXQ3d2UrUU52ZHp0Vk9XdWJuQkE9PQo=",
+      "url": "https://raw.githubusercontent.com/clarvo888/desktoppet-releases/main/v0.4.0/DesktopPet.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaGFIQlVHUGc4NTJRc3VLSHMwNGl3UnFvVG1hSncvdmRKRjhJNjZ6QXBTVGM0NldQaHV0VURJWmk4Q04yelFEZXFkRFJ1RTFSaU5wSit4S3JqdUNlNUZ1UUlDYmJBYWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA1Nzc3CWZpbGU6RGVza3RvcFBldC5hcHAudGFyLmd6CXZlcnNpb246MC40LjAKR0c1ejFKaXg2RE1CcGRoakJscU0zVjIwQlNXSFR1Nm1NL2dLdTNxMk1CMjlCN1VDdCtOV1dsNjNKRDVQMVpIZk4zeXQ3d2UrUU52ZHp0Vk9XdWJuQkE9PQo=",
+      "url": "https://raw.githubusercontent.com/clarvo888/desktoppet-releases/main/v0.4.0/DesktopPet.app.tar.gz"
+    }
+  }
+}
