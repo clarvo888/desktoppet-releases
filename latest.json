@@ -1,19 +1,19 @@
 {
-  "version": "0.6.0",
-  "notes": "加了 Groq 等有免费额度的 AI，宠物说话更像它自己，还能自己定说话方式。设置里可以换成英文。 EN: Free AI options such as Groq, pets that sound more like themselves, a talking style you can set, and an English version.",
-  "pub_date": "2026-12-30T06:21:50Z",
+  "version": "0.7.0",
+  "notes": "品种加到 32 个，猫脸和狗脸重做，花色和长毛变种更多。可以玩球和逗猫棒、让它跟着鼠标跑、教指令、玩叠叠乐，衣服能换颜色，每只大小也能自己调。 EN: Now 32 breeds with redone faces, more coats and long-haired varieties. Play ball, let a pet follow your mouse, teach tricks, stack them into a tower, recolor outfits, and set each pet's size.",
+  "pub_date": "2026-12-30T19:03:18Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaGFIQlVHUGc4NXdTR1FXVVhsakNSM2lXeGFtaUs4UE1hZTlVYlRxNS9JNmJVM2RPeFZ1Q2tKMUVSYlR5cEdnbE9uYVVRUVdMM0xUekpuWHczQXI0Wm1OTGVkRTNsa3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjExNzEwCWZpbGU6RGVza3RvcFBldC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMApIYW5EeFpsRk9rWFJKSWlrd012QXl0N0cxaDJFOGRBbkUwT2FleHZjL0FGaThsZk5kQlV2b092TDJvYlA1alhpQlgvWDRsaFVZekEyaEtGcUNZNnhDZz09Cg==",
-      "url": "https://raw.githubusercontent.com/clarvo888/desktoppet-releases/main/v0.6.0/DesktopPet-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaGFIQlVHUGc4NTVBMTZuNTNWcCs0dW8zZkRyMWdRVng1VEVDdXBMU05RelBQZ3BnOXlXL2pmRTNwTDNnVDduZ3BvMUF3emZwNXg0MURjR1RFZVpvbE1JNTVBRzdlM2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjU3Mzk3CWZpbGU6RGVza3RvcFBldC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMAo2N2c4eW1wMEFKdXZEcW84dk45ejFPdkxXWTN5a3pOWm0zS1FWcE96YlI5MWFEVC91eWNORkpaeGp5WkUwVnVjUUFsZmx0ZFFtbWg0TG1DMHZMLzdDZz09Cg==",
+      "url": "https://raw.githubusercontent.com/clarvo888/desktoppet-releases/main/v0.7.0/DesktopPet-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaGFIQlVHUGc4NTIrQ0NpejdwUEtpNGZhQXJldkVobE1kQ3ppdnJZck85Y3A2ZTNlYzY3eTYySk8zUlNPNGRqYmdFQ0Z1OUpoc0VwNEE1U3dONWRCb2FibkpwMHBnQUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjExNzEwCWZpbGU6RGVza3RvcFBldC5hcHAudGFyLmd6CXZlcnNpb246MC42LjAKbVo2TEpGZ080a1FwQzhEQTFWNk9nS3JkUFYzMnJabXBZVCtjM1V0Q1BsT1I0YU11RTU2UUpVa3hHWSs1STNRK3lGY09WVWhLVDNyRElTT3RxM0FIQlE9PQo=",
-      "url": "https://raw.githubusercontent.com/clarvo888/desktoppet-releases/main/v0.6.0/DesktopPet.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaGFIQlVHUGc4NTlZOFBETkZwSjFWUnNUUFFPTzdmdEx2SEowZGxMNHk2ZGllQ3pFM0tFYm9BTzNUcWhXSTkwcklwNFlmVXFBMHRyZ3VpSTk5OXZaUVNSVG5SZnhGUUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjU3Mzk4CWZpbGU6RGVza3RvcFBldC5hcHAudGFyLmd6CXZlcnNpb246MC43LjAKU1U0UjlsajgwMENpZFFndnRNNUpKMFJiUXdmVzdWQXdCLzFwNHovaXNXQ1EyYzJOa214bHVlTG9NbFh0NmhNb09lSHFzOTFtMkJXejg5WlVGU1J2Qnc9PQo=",
+      "url": "https://raw.githubusercontent.com/clarvo888/desktoppet-releases/main/v0.7.0/DesktopPet.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaGFIQlVHUGc4NTIrQ0NpejdwUEtpNGZhQXJldkVobE1kQ3ppdnJZck85Y3A2ZTNlYzY3eTYySk8zUlNPNGRqYmdFQ0Z1OUpoc0VwNEE1U3dONWRCb2FibkpwMHBnQUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjExNzEwCWZpbGU6RGVza3RvcFBldC5hcHAudGFyLmd6CXZlcnNpb246MC42LjAKbVo2TEpGZ080a1FwQzhEQTFWNk9nS3JkUFYzMnJabXBZVCtjM1V0Q1BsT1I0YU11RTU2UUpVa3hHWSs1STNRK3lGY09WVWhLVDNyRElTT3RxM0FIQlE9PQo=",
-      "url": "https://raw.githubusercontent.com/clarvo888/desktoppet-releases/main/v0.6.0/DesktopPet.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaGFIQlVHUGc4NTlZOFBETkZwSjFWUnNUUFFPTzdmdEx2SEowZGxMNHk2ZGllQ3pFM0tFYm9BTzNUcWhXSTkwcklwNFlmVXFBMHRyZ3VpSTk5OXZaUVNSVG5SZnhGUUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjU3Mzk4CWZpbGU6RGVza3RvcFBldC5hcHAudGFyLmd6CXZlcnNpb246MC43LjAKU1U0UjlsajgwMENpZFFndnRNNUpKMFJiUXdmVzdWQXdCLzFwNHovaXNXQ1EyYzJOa214bHVlTG9NbFh0NmhNb09lSHFzOTFtMkJXejg5WlVGU1J2Qnc9PQo=",
+      "url": "https://raw.githubusercontent.com/clarvo888/desktoppet-releases/main/v0.7.0/DesktopPet.app.tar.gz"
     }
   }
 }
