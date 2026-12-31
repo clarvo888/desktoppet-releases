@@ -1,6 +1,6 @@
 <p align="right">中文 · <a href="README.en.md">English</a></p>
 
-<p align="center"><img src="art/hello.webp" alt="桌宠：一群羊毛毡小动物，住在你的桌面上" width="100%"></p>
+<p align="center"><img src="art/hello.webp" alt="到处都是毛：养在桌面上的毛孩子。你忙你的，它陪它的。" width="100%"></p>
 
 <p align="center">
   <a href="https://github.com/clarvo888/desktoppet-releases/raw/main/DesktopPet-Windows.zip"><img src="art/win.webp" alt="下载 Windows 版" width="300"></a>
@@ -10,7 +10,7 @@
 
 <p align="center">免费。第一次打开系统会拦一下，<a href="#第一次打开">照着点几下就好</a>。</p>
 
-去小屋领一只回家，它就在你桌面上住下了。你忙你的，它在旁边打滚、发呆、睡觉。想起来了就摸一下。
+去小屋领一只回家，它就在你桌面上住下了，自己打滚、发呆、睡觉。想起来了就摸一下。
 
 没顾上也没关系。它不会生病，不会跑掉，也不会怪你。
 
