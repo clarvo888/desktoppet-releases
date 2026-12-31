@@ -1,6 +1,6 @@
 <p align="right"><a href="README.md">中文</a> · English</p>
 
-<p align="center"><img src="art/hello_en.webp" alt="Desktop Pet: little felted animals that live on your desktop" width="100%"></p>
+<p align="center"><img src="art/hello_en.webp" alt="Fur Everywhere: they live on your desktop. You do your thing, they do theirs." width="100%"></p>
 
 <p align="center">
   <a href="https://github.com/clarvo888/desktoppet-releases/raw/main/DesktopPet-Windows.zip"><img src="art/win_en.webp" alt="Get for Windows" width="300"></a>
@@ -10,7 +10,7 @@
 
 <p align="center">Free. Your computer will grumble the first time you open it. <a href="#opening-it-the-first-time">Here’s how to get past that</a>.</p>
 
-Adopt one from the shelter and it moves in. You get on with your day while it rolls around, stares at nothing and naps in the corner. Give it a pat when you think of it.
+Adopt one from the shelter and it moves in. It rolls around, stares at nothing and naps in the corner. Give it a pat when you think of it.
 
 Busy week? That’s fine. It won’t get sick, run away or hold it against you.
 
