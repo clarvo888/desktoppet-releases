@@ -1,19 +1,19 @@
 {
-  "version": "0.10.0",
-  "notes": "两只可以围着一盘一起吃饭，吃不下会叫好朋友来帮忙；难得的时刻会自己拍成拍立得，收进相册；八种性格吃法不同；没有红条催你了，离开再久它也好好的；更省电。 EN: Two pets can share a plate, and a full one calls a friend over to help. Special moments become instant photos in an album. Eight ways of eating to match each personality. No more red bars: however long you are away, your pet is fine. Uses less power.",
-  "pub_date": "2026-12-31T00:50:25Z",
+  "version": "0.11.0",
+  "notes": "宠物会出声了，很轻，可以调音量或关掉；小屋窗外有四季和天气；宠物之间会互相舔毛、抢玩具、学动作、挤一个窝；可以选小时候的样子；新品种中国田园犬。 EN: Pets now make soft sounds, with a volume slider and an off switch. Seasons and weather outside the window. Pets groom each other, snatch toys, copy each other and share a bed. Choose a little one if you like. New breed: Chinese Village Dog.",
+  "pub_date": "2026-12-31T03:30:38Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaGFIQlVHUGc4NXpIMlVVRG05eFk5SlVReithVW9TTk1qS2JPRDV3R2dnQndXbnN2NHVuK29CeTZWM1BmcDExRDM1THJ5R2d1ckNUczFEZ0pBMmxyYVdDckk2UXdDdXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njc4MjI0CWZpbGU6RGVza3RvcFBldC1zZXR1cC5leGUJdmVyc2lvbjowLjEwLjAKQ2dtVXlxTndEVExQVFFEK012QjZlaVZCb2svV0MvTnYzck5BbTJ3cm1RSDU2VFhsWGFCem5HMTVRUEF5YmlNSU1MbjdsWXFGdFZzY2p6WHNnVEZ1Q2c9PQo=",
-      "url": "https://raw.githubusercontent.com/clarvo888/desktoppet-releases/main/v0.10.0/DesktopPet-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaGFIQlVHUGc4NTRlUkUwVG5odCtaZVRXZE1kV29lakRWNHVLd24xQnc0cnlGdnp2L2R5SG5DM2UxVDVPNFgxM3hYVU5VanpyUmJzTnNxdC9wWVRNV0h6VW53bmF3Q2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njg3ODM3CWZpbGU6RGVza3RvcFBldC1zZXR1cC5leGUJdmVyc2lvbjowLjExLjAKZklVZ21PeEFzR0ZkSFFrTUhkWkRYN2pWZjA4VGViMUNaQ1hqeFJiTXlVS1JackRqb0ZaTEE0THFabnZ4TTNwUmoyQUpZVEVaMXladUJpZXE1MGlpQXc9PQo=",
+      "url": "https://raw.githubusercontent.com/clarvo888/desktoppet-releases/main/v0.11.0/DesktopPet-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaGFIQlVHUGc4NTdJalVVYkQvU3J6NlpPRFl4S2wySFZUNDk5NEVzOEFkaVh2SGNSNk1RWDJ1aHhiZkd0Ri9xVkNlbUlvL1RhZEluQlBmZzNHYmNkcUJOTXlENHh1Y0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njc4MjI1CWZpbGU6RGVza3RvcFBldC5hcHAudGFyLmd6CXZlcnNpb246MC4xMC4wCnN2U1M2QzBodkZHTnE5eXE5dW5qTU5ZMHBqYU1OOFZpNTZVRC9kUmtUR0FqV3htNmp6c1FDQjlXcjJKNDlKMUxqSkFkcVkzMkFrdkdsWXZPbnRVa0FRPT0K",
-      "url": "https://raw.githubusercontent.com/clarvo888/desktoppet-releases/main/v0.10.0/DesktopPet.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaGFIQlVHUGc4NTVMeDZieUZ0WlM0NFhtYzBtd0xiNXFseXBKN2U5WHB4WHY5bmh4Vmc3QTdrTitoQnA3NUFGMnkxTk9GRlg5ckZXeXhRWEdVeWg1NWh4aWUyL1cwMUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njg3ODM4CWZpbGU6RGVza3RvcFBldC5hcHAudGFyLmd6CXZlcnNpb246MC4xMS4wCm9rd1ROc2wzeHdVSm84aHVkbzduSldCTUZWYkZXUTRPMjVhQVkwY1hqRGRNdk1nZ24xcUVuUWpEV1NvL1NQUmhHZU5wZVhwUi91SFdieFFWNDVuUUR3PT0K",
+      "url": "https://raw.githubusercontent.com/clarvo888/desktoppet-releases/main/v0.11.0/DesktopPet.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaGFIQlVHUGc4NTdJalVVYkQvU3J6NlpPRFl4S2wySFZUNDk5NEVzOEFkaVh2SGNSNk1RWDJ1aHhiZkd0Ri9xVkNlbUlvL1RhZEluQlBmZzNHYmNkcUJOTXlENHh1Y0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njc4MjI1CWZpbGU6RGVza3RvcFBldC5hcHAudGFyLmd6CXZlcnNpb246MC4xMC4wCnN2U1M2QzBodkZHTnE5eXE5dW5qTU5ZMHBqYU1OOFZpNTZVRC9kUmtUR0FqV3htNmp6c1FDQjlXcjJKNDlKMUxqSkFkcVkzMkFrdkdsWXZPbnRVa0FRPT0K",
-      "url": "https://raw.githubusercontent.com/clarvo888/desktoppet-releases/main/v0.10.0/DesktopPet.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaGFIQlVHUGc4NTVMeDZieUZ0WlM0NFhtYzBtd0xiNXFseXBKN2U5WHB4WHY5bmh4Vmc3QTdrTitoQnA3NUFGMnkxTk9GRlg5ckZXeXhRWEdVeWg1NWh4aWUyL1cwMUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njg3ODM4CWZpbGU6RGVza3RvcFBldC5hcHAudGFyLmd6CXZlcnNpb246MC4xMS4wCm9rd1ROc2wzeHdVSm84aHVkbzduSldCTUZWYkZXUTRPMjVhQVkwY1hqRGRNdk1nZ24xcUVuUWpEV1NvL1NQUmhHZU5wZVhwUi91SFdieFFWNDVuUUR3PT0K",
+      "url": "https://raw.githubusercontent.com/clarvo888/desktoppet-releases/main/v0.11.0/DesktopPet.app.tar.gz"
     }
   }
 }

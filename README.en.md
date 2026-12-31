@@ -2,7 +2,7 @@
 
 [中文](README.md)
 
-Needle-felted pets that live on your desktop. Cats, dogs, rabbits, ducks, birds, hamsters and guinea pigs, 32 breeds in all, for Windows and Mac. Plate their meals, let two share a dish, collect instant photos, throw toys, let one follow your mouse, teach tricks with treats, play hide and seek, and stack them into a pet tower. English and Chinese.
+Needle-felted pets that live on your desktop. Cats, dogs, rabbits, ducks, birds, hamsters and guinea pigs, 33 breeds in all, grown up or little, for Windows and Mac. They make soft sounds, play with each other and watch the seasons out the window. Plate their meals, let two share a dish, collect instant photos, throw toys, let one follow your mouse, teach tricks with treats, play hide and seek, and stack them into a pet tower. English and Chinese.
 
 ## Download
 
