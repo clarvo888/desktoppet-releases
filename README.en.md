@@ -2,7 +2,7 @@
 
 [中文](README.md)
 
-Needle-felted pets that live on your desktop. Cats, dogs, rabbits, ducks, birds, hamsters and guinea pigs, 33 breeds in all, grown up or little, for Windows and Mac. They make soft sounds, play with each other and watch the seasons out the window. Plate their meals, let two share a dish, collect instant photos, throw toys, let one follow your mouse, teach tricks with treats, play hide and seek, and stack them into a pet tower. English and Chinese.
+Needle-felted pets that live on your desktop. Cats, dogs, rabbits, ducks, birds, hamsters and guinea pigs, 33 breeds in all, grown up or little, for Windows and Mac. They play with each other and watch the seasons out the window. Plate their meals, let two share a dish, collect instant photos, throw toys, let one follow your mouse, teach tricks with treats, play hide and seek, and stack them into a pet tower. English and Chinese.
 
 ## Download
 
@@ -43,7 +43,7 @@ You can play without a key: pets talk according to their breed and personality. 
 - Paid ones work too: Claude, ChatGPT (OpenAI), DeepSeek, Kimi, Qwen, SiliconFlow and Grok, or enter any compatible address. They bill your own account.
 - You need an API key from the provider’s developer site. A ChatGPT Plus subscription is something else.
 - Your key stays in your computer’s keychain. Your chats are sent to the provider you picked.
-- Doesn’t sound like your pet? Try another model in Settings, or click “How it talks” on the Chat page and write what you want, such as “call me boss”.
+- Doesn’t sound like your pet? Try another model in Settings, or click “How it talks” on the Chat page and write what you want, such as “call me Bo”.
 
 ## Language
 
