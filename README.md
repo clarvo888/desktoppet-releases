@@ -1,35 +1,74 @@
-# 桌宠
+<p align="right">中文 · <a href="README.en.md">English</a></p>
 
-[English](README.en.md)
+<p align="center"><img src="art/hello.webp" alt="桌宠：一群羊毛毡小动物，住在你的桌面上" width="100%"></p>
 
-住在桌面上的羊毛毡宠物。猫、狗、兔子、鸭子、小鸟、仓鼠和天竺鼠，共 33 个品种，还能选小时候的样子。它们会自己互相玩，小屋窗外有四季和天气；可以自己摆盘配餐、让两只一起吃饭、收集拍立得、一起玩玩具、让它跟着鼠标跑、拿零食教动作、捉迷藏、玩叠叠乐，Windows 和 Mac 都能用，有中文和英文界面。
+<p align="center">
+  <a href="https://github.com/clarvo888/desktoppet-releases/raw/main/DesktopPet-Windows.zip"><img src="art/win.webp" alt="下载 Windows 版" width="300"></a>
+  &nbsp;
+  <a href="https://github.com/clarvo888/desktoppet-releases/raw/main/DesktopPet-Mac.zip"><img src="art/mac.webp" alt="下载 Mac 版" width="300"></a>
+</p>
 
-## 下载
+<p align="center">免费。第一次打开系统会拦一下，<a href="#第一次打开">照着点几下就好</a>。</p>
 
-- **Windows（10 或 11）**：[DesktopPet-Windows.zip](https://github.com/clarvo888/desktoppet-releases/raw/main/DesktopPet-Windows.zip)
-- **Mac（11 或更新，苹果芯片和 Intel 都行）**：[DesktopPet-Mac.zip](https://github.com/clarvo888/desktoppet-releases/raw/main/DesktopPet-Mac.zip)
+去小屋领一只回家，它就在你桌面上住下了。你忙你的，它在旁边打滚、发呆、睡觉。想起来了就摸一下。
 
-## 第一次安装
+没顾上也没关系。它不会生病，不会跑掉，也不会怪你。
 
-程序没有付费签名，第一次打开时系统会拦一下，放行一次就好。
+## 它们平时在干嘛
+
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center"><img src="art/pet.webp" alt="被摸头的英短"><br><b>等你摸</b><br>摸头、挠下巴、揉肚子，反应都不一样</td>
+    <td width="33%" valign="top" align="center"><img src="art/box.webp" alt="坐在纸箱里的猫"><br><b>钻纸箱</b><br>给它摆个窝，它自己会进去</td>
+    <td width="33%" valign="top" align="center"><img src="art/stack.webp" alt="圣伯纳背着柯基，柯基顶着仓鼠"><br><b>叠高高</b><br>小的放到大的背上，还能再放一只</td>
+  </tr>
+  <tr>
+    <td valign="top" align="center"><img src="art/follow.webp" alt="追着鼠标跑的腊肠"><br><b>追鼠标</b><br>你去哪它去哪，路上还会捡东西</td>
+    <td valign="top" align="center"><img src="art/photo.webp" alt="三张拍立得"><br><b>被偷拍</b><br>好玩的瞬间会变成拍立得，收进相册</td>
+    <td valign="top" align="center"><img src="art/dress.webp" alt="戴生日帽的法斗、戴围巾的缅因猫、背翅膀的鸭子"><br><b>换衣服</b><br>帽子、围巾、毛衣、小翅膀，颜色随你挑</td>
+  </tr>
+</table>
+
+还有配餐、洗澡、扔球、捉迷藏、拿零食教动作。它们之间也会交朋友，熟了会凑一起吃饭。
+
+要专注的时候，它陪你一起安静。该喝水、该开会了，它来叫你。平时不出声，想听叫声和脚步声，去设置里打开。
+
+## 想领谁
+
+一共 33 种。同一种也只只不同：花色、眼睛、鼻头、肉垫都是随机的，不喜欢就再刷一批。大部分还能选小时候的样子。
+
+<p align="center"><img src="art/breeds.webp" alt="33 个品种的全家福" width="100%"></p>
+
+## 第一次打开
+
+这是自己做着玩的小程序，没花钱买系统认证，所以电脑会先问你一句。放行一次，以后就不问了。
 
 **Windows**
-1. 解压下载的 zip，双击里面的 `DesktopPet-Windows.exe`。
-2. 如果出现蓝色的「Windows 已保护你的电脑」，点「更多信息」，再点「仍要运行」。
-3. 装好后宠物小屋会自己打开，先领养一只。
+
+1. 解压 zip，双击 `DesktopPet-Windows.exe`。
+2. 看到蓝色的「Windows 已保护你的电脑」，点「更多信息」→「仍要运行」。
+3. 小屋自己会打开，去领一只吧。
 
 **Mac**
-1. 双击下载的 zip 解压，把 `DesktopPet` 拖进「应用程序」。一定要拖进去，不然以后没法自动更新。
-2. 双击打开。系统说无法验证时先点「完成」。
-3. 打开「系统设置」→「隐私与安全性」，拉到最下面，点「仍要打开」。
 
-**以前装过 0.3 或更早的版本**：先在托盘图标里退出桌宠，再按上面的步骤装一遍，直接盖过旧的。宠物、饰品和提醒都会留着。Windows 如果问要不要先卸载旧版，两种都行，只是别勾「删除应用程序数据」。
+1. 双击 zip 解压，把 `DesktopPet` 拖进「应用程序」。这步别省，不然以后不能自动更新。
+2. 双击打开，系统说没法验证，点「完成」。
+3. 去「系统设置」→「隐私与安全性」，拉到最下面，点「仍要打开」。
 
-## 想真的聊天（可选）
+## 装好以后
 
-不填 Key 也能玩，宠物会按自己的品种和性格说话。想让它真的陪聊、帮写邮件草稿：打开「设置」→「AI 聊天」，选一家，把自己的 Key 贴进去，点「保存」。程序会自动挑一个能用的模型。
+**更新**：不用再回来下载。有新版它自己在后台下好，下次打开就换上了，宠物和衣服都在。想马上换，去「设置」里点。
 
-**不想花钱的话**，这几家有免费额度（2026 年 12 月查到的，各家以后可能会改）：
+**换语言**：「设置」最上面，中文和 English 随时切。
+
+<details>
+<summary><b>想让它真的陪你聊天？</b>（可选，有免费的）</summary>
+
+<br>
+
+不设置也会说话，每只按自己的品种和脾气来。想跟它有来有回地聊，或者让它帮忙起草邮件，就去「设置」→「AI 聊天」选一家，贴上自己的 Key，点「保存」。模型它自己会挑。
+
+这几家有免费额度（2026 年 12 月查的，以后可能会变）：
 
 | 哪一家 | 免费多少 | 去哪拿 Key |
 |---|---|---|
@@ -42,22 +81,22 @@
 | Ollama 云端 | 每个月一点额度 | [ollama.com](https://ollama.com/settings/keys) |
 | Cohere | 试用 Key 每月 1000 句 | [dashboard.cohere.com](https://dashboard.cohere.com/api-keys) |
 
-- 付费的也能用：Claude、ChatGPT（OpenAI）、DeepSeek、Kimi、通义千问、硅基流动、Grok，还能自己填接口地址。费用从你自己的账户扣。
-- 要的是 API Key，在那一家的开放平台申请，跟 ChatGPT Plus 这类会员不是一回事。
-- 说话不像它：先在「设置」里换个模型，再到「聊天」页点「说话方式」，写上你想要的样子，比如「叫我阿布」。喜欢哪句回答，就点「就要这样说」。
+- 付费的也行：Claude、ChatGPT（OpenAI）、DeepSeek、Kimi、通义千问、硅基流动、Grok，或者自己填接口地址。钱从你自己的账户扣。
+- 要的是开放平台上的 API Key，跟 ChatGPT Plus 这类会员是两回事。
+- 说话不像它？换个模型，或者在「聊天」页点「说话方式」，写上你想要的，比如「叫我阿布」。喜欢哪句，点「就要这样说」。
 - Key 只存在你电脑的系统钥匙串里。聊天内容会发给你选的那一家。
 
-## 换语言
+</details>
 
-「设置」最上面可以选简体中文或 English，马上生效。
+<details>
+<summary><b>遇到小麻烦</b></summary>
 
-## 以后更新
+<br>
 
-不用再来这里。从 0.4.0 起，程序会在后台下好新版本，下次打开时自动换上，宠物、饰品和提醒都会留着。
+- **更新没装上**：回这里重新下载，直接盖着装，宠物不会丢。
+- **不想自动更新**：「设置」里可以关。
+- **Mac 更新后问钥匙串**：填过聊天 Key 才会问，输入电脑密码，点「始终允许」。
+- **从 0.3 或更早的版本来**：先在托盘图标里退出，再装新的。Windows 要是问你卸不卸载旧版，都行，别勾「删除应用程序数据」就好。
+- **安全吗**：更新只从这个仓库下载，装之前会核对签名，对不上就不装。
 
-- 想马上换：打开「设置」，点「现在换上」。
-- 不想自动更新：在「设置」里关掉。
-- 更新没装上：回到这里重新下载，按上面的步骤盖着旧版装一遍。
-- Mac 更新后，如果你填过聊天用的 Key，系统可能会再问一次能不能读钥匙串，输入电脑密码后点「始终允许」。
-
-更新只从这个仓库下载，装之前会核对签名，对不上的不装。
+</details>
