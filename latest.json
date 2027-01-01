@@ -1,19 +1,19 @@
 {
-  "version": "0.11.2",
-  "notes": "有新名字了：到处都是毛。作揖、握手、挥手的时候，后腿坐得稳稳的；被拎起来再放下，不会再浮在半空。 EN: New name: Fur Everywhere. Pets now sit properly when they beg, shake hands or wave, and no longer float after being picked up.",
-  "pub_date": "2026-12-31T06:36:45Z",
+  "version": "0.11.3",
+  "notes": "毛重新做过了：更厚更软，长毛的不再炸毛；耳朵和头长在一起，看不出接缝。叠叠乐会慢悠悠地晃；点宠物、拖宠物时的闪烁也修了。 EN: Softer, thicker wool, and ears that blend into the head. Pet stacks now sway gently, and we fixed the flicker when you click or drag a pet.",
+  "pub_date": "2027-01-01T02:24:55Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaGFIQlVHUGc4NXdFTERvQ2FxdTBJWWdMbEtySkNiM1JVY2ZJeUxERTBwZ0c1OXB1VXlUSjBJQnBmSDRFODNEcFgvaDhDVkdHalJocTZSWExMbU4ya0JtcXpUTlFQWnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk5MDA0CWZpbGU6RGVza3RvcFBldC1zZXR1cC5leGUJdmVyc2lvbjowLjExLjIKQU5SM0d1YkV3NnlHZ2d3cmo4RjZNOVc5czc3T0RRazlZTzFzSGV0K3hicXlEeVoreDVvaENjc3dKc0xUWDVwLzNuenNXd0VMNlNrclFiOHV2S0VHRGc9PQo=",
-      "url": "https://raw.githubusercontent.com/clarvo888/desktoppet-releases/main/v0.11.2/DesktopPet-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaGFIQlVHUGc4NTk1WlNPZ2JrVHhXU2xUNG9YOEVSZjI0RlZzUUl0dzkxMlpLSVRNMHlIQ1RobG5lM0d2Tlh6YlAveEgwaVgzaHBsM29NQm0xQXZoZWpSWGZob2ExNXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzcwMjk0CWZpbGU6RGVza3RvcFBldC1zZXR1cC5leGUJdmVyc2lvbjowLjExLjMKU0RRVmh1N2VCZXRjWmhLc2tqMU0xSnRxZHhzbmt6Q3JrL0pEdzBFbEtPbVNibFZ1Nm0zZVR1TnVmUTFjSE84dFptZ1kxNjBrVUpoMFNXd25yb2tJQ3c9PQo=",
+      "url": "https://raw.githubusercontent.com/clarvo888/desktoppet-releases/main/v0.11.3/DesktopPet-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaGFIQlVHUGc4NTRRbkdTTm5zU0U1SmlPbEt6VThTWkxsWm03SHRCRFNWTXM2dkJWaVIxbGREdXZTZG9ON3F2Y2VMTEFCV3pMR3BlVGRVUjRRcUxkNVBHQzZ4Uk9DRUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk5MDA1CWZpbGU6RGVza3RvcFBldC5hcHAudGFyLmd6CXZlcnNpb246MC4xMS4yCkxyZnZLK1NFMGozWnAxeUpwV1J6dWVMazArMmQ5U091U3owWXBJN1BRVi9jM3dTSHdJcXAwMnJyZFRSeTlEN2lJZ20vbURtc2htVnJQMmN5VU5VaEJ3PT0K",
-      "url": "https://raw.githubusercontent.com/clarvo888/desktoppet-releases/main/v0.11.2/DesktopPet.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaGFIQlVHUGc4NTZxK3hUam5lcW9Hekt2dFJ1U2k1S2FKSDBMTXhLMndkNERvMmZnQlVYUUtpYzMyZkdTN1UxOUwxRkkzUkI3ZkplZTlWT21QMzYrVGNhem9ZVzdvNHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzcwMjk0CWZpbGU6RGVza3RvcFBldC5hcHAudGFyLmd6CXZlcnNpb246MC4xMS4zCnFFdXhWK3VHc1JPRE9Ed2U1eVlxeHFabE15VktVTmo0eXByaDRMZGJTUlRiQ0tJZmMvYUZabWlyODZhb0Z3VlU1U2lQd0M4Q05jK0VkblBkcFBlbENBPT0K",
+      "url": "https://raw.githubusercontent.com/clarvo888/desktoppet-releases/main/v0.11.3/DesktopPet.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaGFIQlVHUGc4NTRRbkdTTm5zU0U1SmlPbEt6VThTWkxsWm03SHRCRFNWTXM2dkJWaVIxbGREdXZTZG9ON3F2Y2VMTEFCV3pMR3BlVGRVUjRRcUxkNVBHQzZ4Uk9DRUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk5MDA1CWZpbGU6RGVza3RvcFBldC5hcHAudGFyLmd6CXZlcnNpb246MC4xMS4yCkxyZnZLK1NFMGozWnAxeUpwV1J6dWVMazArMmQ5U091U3owWXBJN1BRVi9jM3dTSHdJcXAwMnJyZFRSeTlEN2lJZ20vbURtc2htVnJQMmN5VU5VaEJ3PT0K",
-      "url": "https://raw.githubusercontent.com/clarvo888/desktoppet-releases/main/v0.11.2/DesktopPet.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaGFIQlVHUGc4NTZxK3hUam5lcW9Hekt2dFJ1U2k1S2FKSDBMTXhLMndkNERvMmZnQlVYUUtpYzMyZkdTN1UxOUwxRkkzUkI3ZkplZTlWT21QMzYrVGNhem9ZVzdvNHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzcwMjk0CWZpbGU6RGVza3RvcFBldC5hcHAudGFyLmd6CXZlcnNpb246MC4xMS4zCnFFdXhWK3VHc1JPRE9Ed2U1eVlxeHFabE15VktVTmo0eXByaDRMZGJTUlRiQ0tJZmMvYUZabWlyODZhb0Z3VlU1U2lQd0M4Q05jK0VkblBkcFBlbENBPT0K",
+      "url": "https://raw.githubusercontent.com/clarvo888/desktoppet-releases/main/v0.11.3/DesktopPet.app.tar.gz"
     }
   }
 }
